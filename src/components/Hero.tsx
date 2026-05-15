@@ -10,8 +10,8 @@ export default function Hero() {
   return (
     <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden px-6 pt-24 pb-12 z-10">
 
-      {/* Giant Background Text - Permanent Cinematic Identity */}
-      <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none z-0">
+      {/* Giant Background Text - Optimized for Mobile & Desktop */}
+      <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none z-0 px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 0.1, y: 0 }}
@@ -19,19 +19,15 @@ export default function Hero() {
           className="flex flex-col items-center font-display font-black text-transparent leading-[0.7] tracking-tighter"
         >
           <span
-            className="text-[25vw] uppercase"
-            style={{ WebkitTextStroke: "3px rgba(242, 235, 235, 1)" }}
+            className="text-[40vw] md:text-[25vw] uppercase"
+            style={{ WebkitTextStroke: "2px rgba(255, 255, 255, 1)" }}
           >
             JHANSI
           </span>
-          <span
-            className="text-[25vw] uppercase"
-            style={{ WebkitTextStroke: "2px rgba(255, 255, 255, 0.4)" }}
-          >
-
-          </span>
         </motion.div>
+
       </div>
+
 
       <div className="max-w-4xl w-full relative z-10 flex flex-col items-center text-center">
         {/* Centered Circular B&W Profile Image */}
