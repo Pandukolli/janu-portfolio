@@ -20,7 +20,7 @@ export default function Hero() {
         >
           <span
             className="text-[25vw] uppercase"
-            style={{ WebkitTextStroke: "2px rgba(255, 255, 255, 0.98)" }}
+            style={{ WebkitTextStroke: "3px rgba(242, 235, 235, 1)" }}
           >
             JHANSI
           </span>
@@ -28,7 +28,7 @@ export default function Hero() {
             className="text-[25vw] uppercase"
             style={{ WebkitTextStroke: "2px rgba(255, 255, 255, 0.4)" }}
           >
-            RANI
+
           </span>
         </motion.div>
       </div>
@@ -71,7 +71,7 @@ export default function Hero() {
           className="flex flex-col items-center"
         >
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-black mb-6 leading-none uppercase tracking-tight">
-            Backend <span className="text-primary">Engineer</span>
+            Software <span className="text-primary">Engineer</span>
           </h1>
 
           <p className="text-base md:text-lg text-foreground/50 mb-10 max-w-2xl leading-relaxed font-medium">
