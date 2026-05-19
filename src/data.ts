@@ -23,9 +23,7 @@ export const skills = [
     category: "Languages & Frameworks",
     items: [
       { name: "Python", level: 95 },
-      { name: "Django", level: 85 },
-      { name: "FastAPI", level: 80 },
-      { name: "Java", level: 70 }
+      { name: "Power BI", level: 85 }
     ],
   },
   {
@@ -41,7 +39,7 @@ export const skills = [
     category: "Databases & Tools",
     items: [
       { name: "SQL / PostgreSQL", level: 88 },
-      { name: "SQLAlchemy", level: 82 },
+      { name: "MySQL", level: 82 },
       { name: "Git / GitHub", level: 90 },
       { name: "Agile/Scrum", level: 95 }
     ],
